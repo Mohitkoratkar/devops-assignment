@@ -1,0 +1,32 @@
+
+# Python virtual environment
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Environment variables and secrets
+.env
+.env.*
+*.pem
+*.key
+*.p12
+.aws/
+
+# IDE configuration
+.vscode/
+.idea/
+
+# Coverage reports
+.coverage
+htmlcov/
+
+# Log files
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
